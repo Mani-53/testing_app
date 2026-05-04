@@ -1,0 +1,158 @@
+.maindiv {
+    display: flex;
+    width: 100%;
+    font-family: 'Cormorant Garamond', 'Georgia', serif;
+}
+
+/* LEFT PANEL */
+.left {
+    position: sticky;
+    top: 0;
+    height: 79vh;
+    width: 40%;
+    background: linear-gradient(145deg, #000000, #111111, #1a1a1a);
+    color: #f5f5f5;
+    padding: 70px 55px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    z-index: 1;
+}
+
+/* BRAND */
+.left h4 {
+    font-weight: 500;
+    font-size: 0.95rem;
+    letter-spacing: 5px;
+    color: rgba(255, 217, 0, 0.7);
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+/* TITLE */
+.left h2 {
+    font-weight: 600;
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin: 10px 0 18px;
+}
+
+/* SUBTEXT */
+.left h5 {
+    font-weight: 400;
+    font-size: 1rem;
+    color: #d8c3a5;
+    margin-bottom: 28px;
+    line-height: 1.6;
+}
+
+/* LIST */
+.ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+.ul li {
+    margin: 10px 0;
+    color: #e8e0d5;
+    padding-left: 22px;
+    position: relative;
+    font-size: 0.95rem;
+    letter-spacing: 0.3px;
+    transition: all 0.3s ease;
+}
+
+.ul li::before {
+    content: "✦";
+    position: absolute;
+    left: 0;
+    color: #d8c3a5;
+}
+
+.ul li:hover {
+    transform: translateX(5px);
+    color: #ffffff;
+}
+
+.right p {
+    transition: all 0.3s ease;
+    color: #000000;
+}
+
+.right p:hover {
+    color: #0A332D;
+    font-weight: 500;
+}
+
+/* PARAGRAPH SWITCH BLOCK */
+.paras {
+    display: flex;
+    background-color: #f5f5f5;
+    width: fit-content;
+    gap: 12px;
+    padding: 6px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+}
+
+.paras p {
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    color: #1a1a1a;
+    padding: 8px 16px;
+    border-radius: 10px;
+}
+
+/* subtle hover instead of harsh border */
+.paras p:hover {
+    background-color: #ffffff;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* RIGHT SIDE INPUT */
+.right input {
+    width: 70%;
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 0.95rem;
+    background: #f5f5f5;
+    transition: all 0.3s ease;
+}
+
+.right h2 {
+    margin: 0px;
+    margin-top: 50px;
+}
+
+.right input:focus {
+    border: none;
+    outline: none;
+    box-shadow: 0px 0px 6px 6px rgba(0, 0, 0, 0.15);
+}
+
+#navlink {
+    text-decoration: none;
+    color: rgba(34, 34, 224, 0.718);
+    transition: all 0.3s ease;
+}
+
+#navlink:hover {
+    color: rgba(34, 34, 224, 1);
+    font-weight: 500;
+}
+
+.active {
+    background-color: #ffffff;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.formdiv {
+    border-left: 3px solid #0A332D96;
+    padding: 30px;
+    border-radius: 12px;
+}
